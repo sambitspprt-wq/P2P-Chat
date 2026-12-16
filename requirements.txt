@@ -1,0 +1,6 @@
+# Runtime dependencies
+customtkinter>=5.2.2      # modern Tkinter widgets (pulls in darkdetect + packaging)
+psutil>=5.9               # optional but recommended: lists every local IPv4 address
+
+# Development / testing (optional - the tests also run with the built-in unittest)
+# pytest>=8.0
